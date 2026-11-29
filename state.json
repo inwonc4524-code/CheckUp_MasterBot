@@ -6,7 +6,7 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 46205756348,
+   "run": 46212490564,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
@@ -18,7 +18,7 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 46201271604,
+   "run": 46206801510,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
@@ -58,7 +58,7 @@
    "problems": []
   }
  },
- "last_run": "2026-11-29T09:20+09:00",
+ "last_run": "2026-11-29T10:54+09:00",
  "summary_date": "2026-11-29",
  "xcheck_seen": {
   "Investment_Forecast": {
