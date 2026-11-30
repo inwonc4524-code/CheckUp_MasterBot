@@ -2,15 +2,15 @@
  "active": {},
  "scanned": {
   "cheongyak-bot/bot.yml": {
-   "run": 46408442002,
+   "run": 46440818067,
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 46421518111,
+   "run": 46449699710,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 46418591702,
+   "run": 46444028143,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -18,11 +18,11 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 46426742458,
+   "run": 46440830400,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 46409862648,
+   "run": 46432328986,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -58,7 +58,7 @@
    "problems": []
   }
  },
- "last_run": "2026-11-30T22:58+09:00",
+ "last_run": "2026-12-01T00:42+09:00",
  "summary_date": "2026-11-30",
  "xcheck_seen": {
   "Investment_Forecast": {
