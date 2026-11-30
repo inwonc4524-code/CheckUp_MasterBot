@@ -6,11 +6,11 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 46401844838,
+   "run": 46421518111,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 46403519200,
+   "run": 46418591702,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -18,11 +18,11 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 46382354341,
+   "run": 46426742458,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 46394219191,
+   "run": 46409862648,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -30,11 +30,11 @@
    "problems": []
   },
   "Market_Cycle_Bot/final-alert.yml": {
-   "run": 46409783854,
+   "run": 46412609179,
    "problems": []
   },
   "Investment_Forecast/etf-bot.yml": {
-   "run": 46397384481,
+   "run": 46420000387,
    "problems": []
   },
   "Investment_Forecast/universe.yml": {
@@ -42,7 +42,7 @@
    "problems": []
   },
   "Stock_Forecast/stock-bot.yml": {
-   "run": 46397494672,
+   "run": 46420181552,
    "problems": []
   },
   "Stock_Forecast/universe.yml": {
@@ -58,7 +58,7 @@
    "problems": []
   }
  },
- "last_run": "2026-11-30T20:41+09:00",
+ "last_run": "2026-11-30T22:58+09:00",
  "summary_date": "2026-11-30",
  "xcheck_seen": {
   "Investment_Forecast": {
