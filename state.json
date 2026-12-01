@@ -1,16 +1,23 @@
 {
- "active": {},
+ "active": {
+  "miss:Investment_NotiBot/attention.yml": {
+   "name": "주식뉴스알림 봇",
+   "kind": "실행 누락",
+   "msg": "'테마 관심도 모으기 (위키백과·구글 트렌드)' 작업이 12/01 12:47 예정이었는데 지금까지 실행되지 않았어요.",
+   "link": "https://github.com/inwonc4524-code/Investment_NotiBot/actions/workflows/attention.yml"
+  }
+ },
  "scanned": {
   "cheongyak-bot/bot.yml": {
-   "run": 46536149255,
+   "run": 46567826348,
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 46548008009,
+   "run": 46580314617,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 46552995502,
+   "run": 46577099392,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -18,11 +25,11 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 46549184695,
+   "run": 46581090387,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 46543328075,
+   "run": 46561131113,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -54,11 +61,11 @@
    "problems": []
   },
   "Investment_NotiBot/gkg_count.yml": {
-   "run": 46345319878,
+   "run": 46573559458,
    "problems": []
   }
  },
- "last_run": "2026-12-01T11:46+09:00",
+ "last_run": "2026-12-01T14:47+09:00",
  "summary_date": "2026-12-01",
  "xcheck_seen": {
   "Investment_Forecast": {
