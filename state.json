@@ -2,15 +2,15 @@
  "active": {},
  "scanned": {
   "cheongyak-bot/bot.yml": {
-   "run": 46440818067,
+   "run": 46536149255,
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 46529536891,
+   "run": 46538846702,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 46515860275,
+   "run": 46532263681,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -18,15 +18,15 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 46440830400,
+   "run": 46541375946,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 46514236535,
+   "run": 46527578368,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
-   "run": 46527493288,
+   "run": 46531386839,
    "problems": []
   },
   "Market_Cycle_Bot/final-alert.yml": {
@@ -34,7 +34,7 @@
    "problems": []
   },
   "Investment_Forecast/etf-bot.yml": {
-   "run": 46526116348,
+   "run": 46530645960,
    "problems": []
   },
   "Investment_Forecast/universe.yml": {
@@ -42,7 +42,7 @@
    "problems": []
   },
   "Stock_Forecast/stock-bot.yml": {
-   "run": 46525361140,
+   "run": 46531183804,
    "problems": []
   },
   "Stock_Forecast/universe.yml": {
@@ -58,76 +58,61 @@
    "problems": []
   }
  },
- "last_run": "2026-12-01T07:45+09:00",
- "summary_date": "2026-11-30",
+ "last_run": "2026-12-01T09:34+09:00",
+ "summary_date": "2026-12-01",
  "xcheck_seen": {
   "Investment_Forecast": {
    "비교에서 뺌: TIGER 배당커버드콜액티브 (1년)": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
    "비교에서 뺌: RISE 코리아밸류업위클리고정커버드콜 (1년)": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
    "최신 가격 못 받음: 518880.SS: 네이버 자료 없음": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
    "최신 가격 못 받음: 513100.SS: 네이버 자료 없음": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
-   },
-   "비교에서 뺌: VanEck Semiconductor ETF (1주)": {
-    "first": "2026-11-28",
-    "days": 3,
-    "last": "2026-11-30"
-   },
-   "비교에서 뺌: iShares Semiconductor ETF (1주)": {
-    "first": "2026-11-28",
-    "days": 3,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    }
   },
   "Stock_Forecast": {
    "비교에서 뺌: 베트남산업은행 (1년)": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
    "비교에서 뺌: 베트남테콤은행 (1년)": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
    "비교에서 뺌: 호치민개발은행 (1년)": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
    "비교에서 뺌: 게마뎁트 그룹 (1년)": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
    "비교에서 뺌: PV시추 (1년)": {
     "first": "2026-11-27",
-    "days": 4,
-    "last": "2026-11-30"
+    "days": 5,
+    "last": "2026-12-01"
    },
-   "비교에서 뺌: 에이피알 (1일)": {
-    "first": "2026-11-28",
-    "days": 3,
-    "last": "2026-11-30"
-   },
-   "비교에서 뺌: 샌디스크 (1일,1주)": {
-    "first": "2026-11-28",
-    "days": 3,
-    "last": "2026-11-30"
+   "비교에서 뺌: GS (1일)": {
+    "first": "2026-12-01",
+    "days": 1,
+    "last": "2026-12-01"
    }
   }
  },
