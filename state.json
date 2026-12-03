@@ -1,5 +1,12 @@
 {
- "active": {},
+ "active": {
+  "miss:Investment_NotiBot/history.yml": {
+   "name": "주식뉴스알림 봇",
+   "kind": "실행 누락",
+   "msg": "'테마별 뉴스 장기 추이' 작업이 12/04 03:40 예정이었는데 지금까지 실행되지 않았어요.",
+   "link": "https://github.com/inwonc4524-code/Investment_NotiBot/actions/workflows/history.yml"
+  }
+ },
  "scanned": {
   "cheongyak-bot/bot.yml": {
    "run": 47142070469,
@@ -10,7 +17,7 @@
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 47161140885,
+   "run": 47188550236,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -22,7 +29,7 @@
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 47144047281,
+   "run": 47172996949,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -58,7 +65,7 @@
    "problems": []
   }
  },
- "last_run": "2026-12-04T03:35+09:00",
+ "last_run": "2026-12-04T05:41+09:00",
  "summary_date": "2026-12-03",
  "xcheck_seen": {
   "Investment_Forecast": {
