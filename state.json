@@ -1,19 +1,19 @@
 {
  "active": {
-  "miss:cheongyak-bot/bot.yml": {
-   "name": "청약 알림 봇",
+  "miss:Investment_NotiBot/history.yml": {
+   "name": "주식뉴스알림 봇",
    "kind": "실행 누락",
-   "msg": "'청약 알림 봇' 작업이 12/06 19:17 예정이었는데 지금까지 실행되지 않았어요.",
-   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/bot.yml"
+   "msg": "'테마별 뉴스 장기 추이' 작업이 12/07 03:40 예정이었는데 지금까지 실행되지 않았어요.",
+   "link": "https://github.com/inwonc4524-code/Investment_NotiBot/actions/workflows/history.yml"
   }
  },
  "scanned": {
   "cheongyak-bot/bot.yml": {
-   "run": 47602313934,
+   "run": 47655345370,
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 47646475918,
+   "run": 47696616421,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
@@ -25,11 +25,11 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 47626210613,
+   "run": 47694213644,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 47602771636,
+   "run": 47648397198,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -65,7 +65,7 @@
    "problems": []
   }
  },
- "last_run": "2026-12-06T21:34+09:00",
+ "last_run": "2026-12-07T05:55+09:00",
  "summary_date": "2026-12-06",
  "xcheck_seen": {
   "Investment_Forecast": {
