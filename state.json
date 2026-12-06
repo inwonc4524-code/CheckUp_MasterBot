@@ -3,29 +3,17 @@
   "miss:cheongyak-bot/bot.yml": {
    "name": "청약 알림 봇",
    "kind": "실행 누락",
-   "msg": "'청약 알림 봇' 작업이 12/06 07:17 예정이었는데 지금까지 실행되지 않았어요.",
+   "msg": "'청약 알림 봇' 작업이 12/06 19:17 예정이었는데 지금까지 실행되지 않았어요.",
    "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/bot.yml"
-  },
-  "miss:Lighting_Job_NotiBot/job_bot.yml": {
-   "name": "라이팅 구인 봇",
-   "kind": "실행 누락",
-   "msg": "'라이팅 구인 알림 봇' 작업이 12/06 09:40 예정이었는데 지금까지 실행되지 않았어요.",
-   "link": "https://github.com/inwonc4524-code/Lighting_Job_NotiBot/actions/workflows/job_bot.yml"
-  },
-  "miss:Investment_NotiBot/stats.yml": {
-   "name": "주식뉴스알림 봇",
-   "kind": "실행 누락",
-   "msg": "'테마별 뉴스 통계' 작업이 12/06 09:25 예정이었는데 지금까지 실행되지 않았어요.",
-   "link": "https://github.com/inwonc4524-code/Investment_NotiBot/actions/workflows/stats.yml"
   }
  },
  "scanned": {
   "cheongyak-bot/bot.yml": {
-   "run": 47529835486,
+   "run": 47602313934,
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 47574380570,
+   "run": 47646475918,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
@@ -37,11 +25,11 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 47588488844,
+   "run": 47626210613,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 47574062350,
+   "run": 47602771636,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -69,15 +57,15 @@
    "problems": []
   },
   "Investment_NotiBot/attention.yml": {
-   "run": 47479777336,
+   "run": 47609614469,
    "problems": []
   },
   "Investment_NotiBot/gkg_count.yml": {
-   "run": 47471426180,
+   "run": 47600807358,
    "problems": []
   }
  },
- "last_run": "2026-12-06T11:42+09:00",
+ "last_run": "2026-12-06T21:34+09:00",
  "summary_date": "2026-12-06",
  "xcheck_seen": {
   "Investment_Forecast": {
