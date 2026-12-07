@@ -3,45 +3,57 @@
   "miss:cheongyak-bot/bot.yml": {
    "name": "청약 알림 봇",
    "kind": "실행 누락",
-   "msg": "'청약 알림 봇' 작업이 12/07 07:17 예정이었는데 지금까지 실행되지 않았어요.",
+   "msg": "'청약 알림 봇' 작업이 12/07 19:17 예정이었는데 지금까지 실행되지 않았어요.",
    "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/bot.yml"
+  },
+  "miss:Lighting_Job_NotiBot/job_bot.yml": {
+   "name": "라이팅 구인 봇",
+   "kind": "실행 누락",
+   "msg": "'라이팅 구인 알림 봇' 작업이 12/07 21:10 예정이었는데 지금까지 실행되지 않았어요.",
+   "link": "https://github.com/inwonc4524-code/Lighting_Job_NotiBot/actions/workflows/job_bot.yml"
+  },
+  "miss:Investment_NotiBot/attention.yml": {
+   "name": "주식뉴스알림 봇",
+   "kind": "실행 누락",
+   "msg": "'테마 관심도 모으기 (위키백과·구글 트렌드)' 작업이 12/07 12:47 예정이었는데 지금까지 실행되지 않았어요.",
+   "link": "https://github.com/inwonc4524-code/Investment_NotiBot/actions/workflows/attention.yml"
   }
  },
  "scanned": {
   "cheongyak-bot/bot.yml": {
-   "run": 47655345370,
+   "run": 47742855824,
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 47732217432,
+   "run": 47808260403,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 47731873983,
+   "run": 47828297428,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
-   "run": 47560612146,
+   "run": 47723678801,
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 47721308589,
+   "run": 47828335735,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 47699550433,
+   "run": 47737344447,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
-   "run": 47440236917,
+   "run": 47803499049,
    "problems": []
   },
   "Market_Cycle_Bot/final-alert.yml": {
-   "run": 47328581278,
+   "run": 47813046900,
    "problems": []
   },
   "Investment_Forecast/etf-bot.yml": {
-   "run": 47439482852,
+   "run": 47821346489,
    "problems": []
   },
   "Investment_Forecast/universe.yml": {
@@ -49,7 +61,7 @@
    "problems": []
   },
   "Stock_Forecast/stock-bot.yml": {
-   "run": 47439927012,
+   "run": 47821638447,
    "problems": []
   },
   "Stock_Forecast/universe.yml": {
@@ -61,11 +73,11 @@
    "problems": []
   },
   "Investment_NotiBot/gkg_count.yml": {
-   "run": 47600807358,
+   "run": 47810540523,
    "problems": []
   }
  },
- "last_run": "2026-12-07T11:52+09:00",
+ "last_run": "2026-12-07T23:10+09:00",
  "summary_date": "2026-12-07",
  "xcheck_seen": {
   "Investment_Forecast": {
