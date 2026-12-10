@@ -333,6 +333,21 @@ def check_bot(owner, bot, state, issues):
             continue
 
         runs = api(f"/repos/{owner}/{repo}/actions/workflows/{wf['id']}/runs?per_page=15").get("workflow_runs", [])
+
+        # 0) 예약 지킴이(keeper.yml) — 한 번에 5시간 40분씩 길게 돌고 스스로 다음 차례를 불러요.
+        #    그래서 보통 '예약 누락'·'느려짐'으로 보지 않고, '지금 돌고 있거나 3시간 안에 돌았는지'만 봐요.
+        #    지킴이가 멈추면 GitHub가 빼먹은 예약을 대신 돌려 줄 수 없어요 (2026-12-10 추가).
+        if wf["path"].endswith("/keeper.yml"):
+            alive = any(r["status"] in ("queued", "in_progress", "waiting", "pending", "requested") for r in runs)
+            recent = [parse_time(r["updated_at"]) for r in runs if r["status"] == "completed"]
+            if not alive and not (recent and NOW - max(recent) < dt.timedelta(hours=3)):
+                when = kst(max(recent)) if recent else "기록 없음"
+                issues.append((f"keeper:{wkey}", name, "지킴이 멈춤",
+                               f"GitHub가 빼먹은 예약을 대신 돌려 주는 '예약 지킴이'가 멈췄어요 (마지막: {when}). "
+                               f"이대로면 예약이 빠져도 메워지지 않아요.", link))
+                bad += 1
+            continue
+
         RUNS_CACHE[(repo, name, wname, link)] = runs
         completed = [r for r in runs if r["status"] == "completed" and r["conclusion"] not in ("skipped", "cancelled")]
         latest = completed[0] if completed else None
