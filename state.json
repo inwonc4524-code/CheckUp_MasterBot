@@ -25,11 +25,11 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 48834744814,
+   "run": 48866888555,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 48837420753,
+   "run": 48855173382,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -37,11 +37,11 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 48790607784,
+   "run": 48858234860,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 48821734988,
+   "run": 48843518850,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -69,7 +69,7 @@
    "problems": []
   },
   "Investment_NotiBot/attention.yml": {
-   "run": 48713790399,
+   "run": 48865381548,
    "problems": []
   },
   "Investment_NotiBot/gkg_count.yml": {
@@ -77,7 +77,7 @@
    "problems": []
   }
  },
- "last_run": "2026-12-12T03:21+09:00",
+ "last_run": "2026-12-12T05:21+09:00",
  "summary_date": "2026-12-11",
  "xcheck_seen": {
   "Investment_Forecast": {
