@@ -5,6 +5,12 @@
    "kind": "실행 실패",
    "msg": "'청약 알림 봇' 작업이 12/12 15:33 실행에서 실패했어요 (연속 2번째).",
    "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/runs/48942209684"
+  },
+  "keeper:cheongyak-bot/keeper.yml": {
+   "name": "청약 알림 봇",
+   "kind": "지킴이 멈춤",
+   "msg": "GitHub가 빼먹은 예약을 대신 돌려 주는 '예약 지킴이'가 멈췄어요 (마지막: 12/12 14:43). 이대로면 예약이 빠져도 메워지지 않아요.",
+   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/keeper.yml"
   }
  },
  "scanned": {
@@ -13,7 +19,7 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 48951390101,
+   "run": 48959588644,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
@@ -21,7 +27,7 @@
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
-   "run": 48857296285,
+   "run": 48960239292,
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
@@ -29,7 +35,7 @@
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 48939075549,
+   "run": 48950708579,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -65,7 +71,7 @@
    "problems": []
   }
  },
- "last_run": "2026-12-12T17:24+09:00",
+ "last_run": "2026-12-12T19:25+09:00",
  "summary_date": "2026-12-12",
  "xcheck_seen": {
   "Investment_Forecast": {
