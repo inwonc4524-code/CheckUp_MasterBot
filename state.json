@@ -9,7 +9,7 @@
   "miss:cheongyak-bot/bot.yml": {
    "name": "청약 알림 봇",
    "kind": "실행 누락",
-   "msg": "'청약 알림 봇' 작업이 12/11 22:17 예정이었는데 지금까지 실행되지 않았어요.",
+   "msg": "'청약 알림 봇' 작업이 12/12 07:17 예정이었는데 지금까지 실행되지 않았어요.",
    "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/bot.yml"
   },
   "keeper:cheongyak-bot/keeper.yml": {
@@ -25,27 +25,27 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 48883041229,
+   "run": 48896911113,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 48872354747,
+   "run": 48895796245,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
-   "run": 48753994415,
+   "run": 48857296285,
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 48858234860,
+   "run": 48902723100,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 48865347831,
+   "run": 48886019885,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
-   "run": 48885217857,
+   "run": 48902041624,
    "problems": []
   },
   "Market_Cycle_Bot/final-alert.yml": {
@@ -53,7 +53,7 @@
    "problems": []
   },
   "Investment_Forecast/etf-bot.yml": {
-   "run": 48884219746,
+   "run": 48901400440,
    "problems": []
   },
   "Investment_Forecast/universe.yml": {
@@ -61,7 +61,7 @@
    "problems": []
   },
   "Stock_Forecast/stock-bot.yml": {
-   "run": 48884284880,
+   "run": 48901956979,
    "problems": []
   },
   "Stock_Forecast/universe.yml": {
@@ -77,74 +77,33 @@
    "problems": []
   }
  },
- "last_run": "2026-12-12T07:22+09:00",
- "summary_date": "2026-12-11",
+ "last_run": "2026-12-12T09:23+09:00",
+ "summary_date": "2026-12-12",
  "xcheck_seen": {
   "Investment_Forecast": {
    "비교에서 뺌: TIGER 배당커버드콜액티브 (1년)": {
     "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
+    "days": 2,
+    "last": "2026-12-12"
    },
    "비교에서 뺌: RISE 코리아밸류업위클리고정커버드콜 (1년)": {
     "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   },
-   "최신 가격 못 받음: 518880.SS: 네이버 자료 없음": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   },
-   "최신 가격 못 받음: 513100.SS: 네이버 자료 없음": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
+    "days": 2,
+    "last": "2026-12-12"
    }
   },
-  "Stock_Forecast": {
-   "비교에서 뺌: 베트남개발은행 (1주,1달)": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   },
-   "비교에서 뺌: 베트남산업은행 (1년)": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   },
-   "비교에서 뺌: 베트남테콤은행 (1년)": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   },
-   "비교에서 뺌: 호치민개발은행 (1년)": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   },
-   "비교에서 뺌: 게마뎁트 그룹 (1년)": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   },
-   "비교에서 뺌: PV시추 (1년)": {
-    "first": "2026-12-11",
-    "days": 1,
-    "last": "2026-12-11"
-   }
-  }
+  "Stock_Forecast": {}
  },
  "advice": {
-  "slow:Investment_NotiBot/투자 테마 뉴스 알림 봇": {
+  "slow:Investment_NotiBot/테마별 뉴스 장기 추이": {
    "name": "주식뉴스알림 봇",
    "kind": "느려짐",
-   "sent": "2026-12-10T23:21+00:00"
+   "sent": "2026-12-12T00:23+00:00"
   },
   "slow:Investment_Forecast/ETF 목록 자동 업데이트 (매달)": {
    "name": "ETF 봇",
    "kind": "느려짐",
-   "sent": "2026-12-04T23:33+00:00"
+   "sent": "2026-12-12T00:23+00:00"
   }
  }
 }
