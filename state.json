@@ -3,14 +3,8 @@
   "fail:cheongyak-bot/bot.yml": {
    "name": "청약 알림 봇",
    "kind": "실행 실패",
-   "msg": "'청약 알림 봇' 작업이 12/13 08:06 실행에서 실패했어요 (연속 3번째).",
-   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/runs/49038199549"
-  },
-  "miss:cheongyak-bot/bot.yml": {
-   "name": "청약 알림 봇",
-   "kind": "실행 누락",
-   "msg": "'청약 알림 봇' 작업이 12/13 19:17 예정이었는데 지금까지 실행되지 않았어요.",
-   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/bot.yml"
+   "msg": "'청약 알림 봇' 작업이 12/13 23:27 실행에서 실패했어요 (연속 4번째).",
+   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/runs/49121534679"
   },
   "keeper:cheongyak-bot/keeper.yml": {
    "name": "청약 알림 봇",
@@ -25,7 +19,7 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 49120658078,
+   "run": 49133047311,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
@@ -41,7 +35,7 @@
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 49107424082,
+   "run": 49119351646,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
@@ -73,11 +67,11 @@
    "problems": []
   },
   "Investment_NotiBot/gkg_count.yml": {
-   "run": 49059379309,
+   "run": 49130713690,
    "problems": []
   }
  },
- "last_run": "2026-12-13T23:21+09:00",
+ "last_run": "2026-12-14T01:22+09:00",
  "summary_date": "2026-12-13",
  "xcheck_seen": {
   "Investment_Forecast": {
