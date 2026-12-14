@@ -3,14 +3,8 @@
   "fail:cheongyak-bot/bot.yml": {
    "name": "청약 알림 봇",
    "kind": "실행 실패",
-   "msg": "'청약 알림 봇' 작업이 12/13 23:27 실행에서 실패했어요 (연속 4번째).",
-   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/runs/49121534679"
-  },
-  "miss:cheongyak-bot/bot.yml": {
-   "name": "청약 알림 봇",
-   "kind": "실행 누락",
-   "msg": "'청약 알림 봇' 작업이 12/14 13:17 예정이었는데 지금까지 실행되지 않았어요.",
-   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/bot.yml"
+   "msg": "'청약 알림 봇' 작업이 12/14 18:59 실행에서 실패했어요 (연속 5번째).",
+   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/runs/49260062802"
   },
   "keeper:cheongyak-bot/keeper.yml": {
    "name": "청약 알림 봇",
@@ -25,11 +19,11 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 49240600178,
+   "run": 49255539310,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 49236240325,
+   "run": 49251390349,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -37,23 +31,23 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 49231189945,
+   "run": 49262519546,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 49224309019,
+   "run": 49241133626,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
-   "run": 49240177635,
+   "run": 49258626851,
    "problems": []
   },
   "Market_Cycle_Bot/final-alert.yml": {
-   "run": 48927225058,
+   "run": 49259824546,
    "problems": []
   },
   "Investment_Forecast/etf-bot.yml": {
-   "run": 49240002509,
+   "run": 49256626348,
    "problems": []
   },
   "Investment_Forecast/universe.yml": {
@@ -61,7 +55,7 @@
    "problems": []
   },
   "Stock_Forecast/stock-bot.yml": {
-   "run": 49240053108,
+   "run": 49256692315,
    "problems": []
   },
   "Stock_Forecast/universe.yml": {
@@ -77,7 +71,7 @@
    "problems": []
   }
  },
- "last_run": "2026-12-14T17:26+09:00",
+ "last_run": "2026-12-14T19:21+09:00",
  "summary_date": "2026-12-14",
  "xcheck_seen": {
   "Investment_Forecast": {
