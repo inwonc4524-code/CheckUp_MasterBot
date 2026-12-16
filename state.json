@@ -1,16 +1,23 @@
 {
- "active": {},
+ "active": {
+  "miss:cheongyak-bot/bot.yml": {
+   "name": "청약 알림 봇",
+   "kind": "실행 누락",
+   "msg": "'청약 알림 봇' 작업이 12/16 11:59 예정이었는데 지금까지 실행되지 않았어요.",
+   "link": "https://github.com/inwonc4524-code/cheongyak-bot/actions/workflows/bot.yml"
+  }
+ },
  "scanned": {
   "cheongyak-bot/bot.yml": {
    "run": 49552182998,
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 49716480245,
+   "run": 49728835715,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 49708889189,
+   "run": 49722151035,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
@@ -18,23 +25,23 @@
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 49708885860,
+   "run": 49727796381,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 49698589955,
+   "run": 49715700729,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
-   "run": 49716846157,
+   "run": 49718713209,
    "problems": []
   },
   "Market_Cycle_Bot/final-alert.yml": {
-   "run": 49530746671,
+   "run": 49721826938,
    "problems": []
   },
   "Investment_Forecast/etf-bot.yml": {
-   "run": 49715021724,
+   "run": 49724347866,
    "problems": []
   },
   "Investment_Forecast/universe.yml": {
@@ -42,7 +49,7 @@
    "problems": []
   },
   "Stock_Forecast/stock-bot.yml": {
-   "run": 49715229235,
+   "run": 49724534020,
    "problems": []
   },
   "Stock_Forecast/universe.yml": {
@@ -50,7 +57,7 @@
    "problems": []
   },
   "Investment_NotiBot/attention.yml": {
-   "run": 49677630583,
+   "run": 49718471406,
    "problems": []
   },
   "Investment_NotiBot/gkg_count.yml": {
@@ -58,7 +65,7 @@
    "problems": []
   }
  },
- "last_run": "2026-12-16T13:25+09:00",
+ "last_run": "2026-12-16T15:21+09:00",
  "summary_date": "2026-12-16",
  "xcheck_seen": {
   "Investment_Forecast": {
