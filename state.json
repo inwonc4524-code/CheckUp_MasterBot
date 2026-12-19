@@ -6,27 +6,27 @@
    "problems": []
   },
   "Lighting_Job_NotiBot/job_bot.yml": {
-   "run": 50400303772,
+   "run": 50405854167,
    "problems": []
   },
   "Investment_NotiBot/breaking.yml": {
-   "run": 50387595983,
+   "run": 50410450110,
    "problems": []
   },
   "Investment_NotiBot/history.yml": {
-   "run": 50173038124,
+   "run": 50371047267,
    "problems": []
   },
   "Investment_NotiBot/news_bot.yml": {
-   "run": 50356943137,
+   "run": 50415257214,
    "problems": []
   },
   "Investment_NotiBot/stats.yml": {
-   "run": 50384181060,
+   "run": 50407531606,
    "problems": []
   },
   "Market_Cycle_Bot/cycle-bot.yml": {
-   "run": 50398206570,
+   "run": 50414350263,
    "problems": []
   },
   "Market_Cycle_Bot/final-alert.yml": {
@@ -34,7 +34,7 @@
    "problems": []
   },
   "Investment_Forecast/etf-bot.yml": {
-   "run": 50397010503,
+   "run": 50409902557,
    "problems": []
   },
   "Investment_Forecast/universe.yml": {
@@ -42,7 +42,7 @@
    "problems": []
   },
   "Stock_Forecast/stock-bot.yml": {
-   "run": 50397145960,
+   "run": 50409907783,
    "problems": []
   },
   "Stock_Forecast/universe.yml": {
@@ -58,61 +58,66 @@
    "problems": []
   }
  },
- "last_run": "2026-12-19T07:26+09:00",
- "summary_date": "2026-12-18",
+ "last_run": "2026-12-19T09:21+09:00",
+ "summary_date": "2026-12-19",
  "xcheck_seen": {
   "Investment_Forecast": {
    "비교에서 뺌: TIGER 배당커버드콜액티브 (1년)": {
     "first": "2026-12-11",
-    "days": 8,
-    "last": "2026-12-18"
+    "days": 9,
+    "last": "2026-12-19"
    },
    "비교에서 뺌: RISE 코리아밸류업위클리고정커버드콜 (1년)": {
     "first": "2026-12-11",
-    "days": 8,
-    "last": "2026-12-18"
+    "days": 9,
+    "last": "2026-12-19"
    },
    "최신 가격 못 받음: 518880.SS: 네이버 자료 없음": {
     "first": "2026-12-13",
-    "days": 6,
-    "last": "2026-12-18"
+    "days": 7,
+    "last": "2026-12-19"
    },
    "최신 가격 못 받음: 513100.SS: 네이버 자료 없음": {
     "first": "2026-12-13",
-    "days": 6,
-    "last": "2026-12-18"
+    "days": 7,
+    "last": "2026-12-19"
    },
    "비교에서 뺌: ACE 미국반도체데일리타겟커버드콜(합성) (1년)": {
     "first": "2026-12-18",
+    "days": 2,
+    "last": "2026-12-19"
+   },
+   "비교에서 뺌: VanEck Semiconductor ETF (1달)": {
+    "first": "2026-12-19",
     "days": 1,
-    "last": "2026-12-18"
+    "last": "2026-12-19"
+   },
+   "비교에서 뺌: iShares Semiconductor ETF (1달)": {
+    "first": "2026-12-19",
+    "days": 1,
+    "last": "2026-12-19"
    }
   },
   "Stock_Forecast": {
    "비교에서 뺌: 베트남테콤은행 (1년)": {
     "first": "2026-12-13",
-    "days": 6,
-    "last": "2026-12-18"
-   },
-   "비교에서 뺌: 호치민개발은행 (1년)": {
-    "first": "2026-12-13",
-    "days": 6,
-    "last": "2026-12-18"
+    "days": 7,
+    "last": "2026-12-19"
    },
    "비교에서 뺌: 게마뎁트 그룹 (1년)": {
     "first": "2026-12-13",
-    "days": 6,
-    "last": "2026-12-18"
+    "days": 7,
+    "last": "2026-12-19"
    },
    "비교에서 뺌: PV시추 (1년)": {
     "first": "2026-12-13",
-    "days": 6,
-    "last": "2026-12-18"
+    "days": 7,
+    "last": "2026-12-19"
    },
    "비교에서 뺌: 베트남개발은행 (1달)": {
     "first": "2026-12-16",
-    "days": 3,
-    "last": "2026-12-18"
+    "days": 4,
+    "last": "2026-12-19"
    }
   }
  },
@@ -122,10 +127,10 @@
    "kind": "불안정",
    "sent": "2026-12-16T00:24+00:00"
   },
-  "slow:Investment_NotiBot/투자 테마 뉴스 알림 봇": {
+  "slow:Investment_NotiBot/테마별 뉴스 장기 추이": {
    "name": "주식뉴스알림 봇",
    "kind": "느려짐",
-   "sent": "2026-12-17T00:25+00:00"
+   "sent": "2026-12-19T00:21+00:00"
   },
   "slow:Investment_Forecast/ETF 목록 자동 업데이트 (매달)": {
    "name": "ETF 봇",
